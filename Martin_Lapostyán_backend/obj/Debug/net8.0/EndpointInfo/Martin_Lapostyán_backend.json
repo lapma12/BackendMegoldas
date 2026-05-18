@@ -1,0 +1,215 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Martin_Lapostyán_backend",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Jegy/feladat12": {
+      "get": {
+        "tags": [
+          "Jegy"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Jegy/feladat13": {
+      "post": {
+        "tags": [
+          "Jegy"
+        ],
+        "parameters": [
+          {
+            "name": "userid",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddJegyDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddJegyDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddJegyDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Jegy/{id}": {
+      "put": {
+        "tags": [
+          "Jegy"
+        ],
+        "parameters": [
+          {
+            "name": "userid",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddJegyDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddJegyDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddJegyDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Jegy"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Tanar/feladat11": {
+      "get": {
+        "tags": [
+          "Tanar"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Tantargy/feladat9": {
+      "get": {
+        "tags": [
+          "Tantargy"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Tantargy/feladat10": {
+      "get": {
+        "tags": [
+          "Tantargy"
+        ],
+        "parameters": [
+          {
+            "name": "sub",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AddJegyDto": {
+        "type": "object",
+        "properties": {
+          "jegySzammal": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "jegySzoveggel": {
+            "type": "string",
+            "nullable": true
+          },
+          "beirasDatuma": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "modositasDatuma": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "idTanarok": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "idTantargyak": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

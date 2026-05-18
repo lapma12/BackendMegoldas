@@ -1,0 +1,111 @@
+[
+  {
+    "ContainingType": "Martin_Laposty\u00E1n_backend.Controllers.JegyController",
+    "Method": "UpdateJegy",
+    "RelativePath": "api/Jegy/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userid",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updateJegyDto",
+        "Type": "Martin_Laposty\u00E1n_backend.Models.DTOs.AddJegyDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Martin_Laposty\u00E1n_backend.Controllers.JegyController",
+    "Method": "DeleteJegy",
+    "RelativePath": "api/Jegy/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Martin_Laposty\u00E1n_backend.Controllers.JegyController",
+    "Method": "GetCountJegy",
+    "RelativePath": "api/Jegy/feladat12",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Martin_Laposty\u00E1n_backend.Controllers.JegyController",
+    "Method": "AddNewJegy",
+    "RelativePath": "api/Jegy/feladat13",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userid",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "addJegyDto",
+        "Type": "Martin_Laposty\u00E1n_backend.Models.DTOs.AddJegyDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Martin_Laposty\u00E1n_backend.Controllers.TanarController",
+    "Method": "GetAllTeacherData",
+    "RelativePath": "api/Tanar/feladat11",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Martin_Laposty\u00E1n_backend.Controllers.TantargyController",
+    "Method": "GetSubjectWithJegy",
+    "RelativePath": "api/Tantargy/feladat10",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sub",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Martin_Laposty\u00E1n_backend.Controllers.TantargyController",
+    "Method": "GetAllSubject",
+    "RelativePath": "api/Tantargy/feladat9",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

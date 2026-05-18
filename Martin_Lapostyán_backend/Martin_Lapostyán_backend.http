@@ -1,0 +1,6 @@
+@Martin_Lapostyán_backend_HostAddress = http://localhost:7214
+
+GET {{Martin_Lapostyán_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
